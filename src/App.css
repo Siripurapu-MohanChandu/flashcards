@@ -43,6 +43,33 @@
   border-radius: 20px;
 }
 
+.app-mode-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.app-mode-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: #8f8fba;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.app-mode-btn--active {
+  color: #d8d8ff;
+  border-color: rgba(108, 99, 255, 0.45);
+  background: rgba(108, 99, 255, 0.15);
+}
+
 /* ─── Main content ─── */
 .app-main {
   flex: 1;
