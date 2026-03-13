@@ -1,0 +1,149 @@
+/* ─── App shell ─── */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0b0b18;
+  color: #e0e0f0;
+}
+
+/* ─── Header ─── */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.app-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.app-logo__icon {
+  color: #6c63ff;
+}
+.app-logo__text {
+  font-size: 1.05rem;
+  font-weight: 700;
+  background: linear-gradient(130deg, #6c63ff, #3ecfcf);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.app-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: #3ecfcf;
+  background: rgba(62, 207, 207, 0.1);
+  border: 1px solid rgba(62, 207, 207, 0.2);
+  padding: 5px 14px;
+  border-radius: 20px;
+}
+
+/* ─── Main content ─── */
+.app-main {
+  flex: 1;
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+}
+
+/* ─── Hero text ─── */
+.app-hero {
+  text-align: center;
+  max-width: 560px;
+}
+.app-title {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #e8e8ff;
+  margin: 0 0 14px;
+}
+.gradient-text {
+  background: linear-gradient(130deg, #6c63ff 0%, #3ecfcf 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.app-sub {
+  font-size: 1.02rem;
+  color: #7070a0;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ─── Error banner ─── */
+.error-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 80, 80, 0.08);
+  border: 1px solid rgba(255, 80, 80, 0.25);
+  color: #ff8080;
+  border-radius: 10px;
+  padding: 12px 18px;
+  width: 100%;
+  max-width: 680px;
+  font-size: 0.875rem;
+}
+
+/* ─── Loading screen ─── */
+.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding-top: 40px;
+}
+.loading-orb {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #6c63ff, #3ecfcf, #6c63ff);
+  animation: spin 1.2s linear infinite;
+  position: relative;
+}
+.loading-orb::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: #0b0b18;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.loading-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #c0c0e8;
+  margin: 0;
+}
+.loading-status {
+  font-size: 0.9rem;
+  color: #6060a0;
+  margin: 0;
+  min-height: 1.4em;
+  text-align: center;
+  max-width: 400px;
+}
+.loading-note {
+  font-size: 0.78rem;
+  color: #3a3a5a;
+  margin: 0;
+}
+
+/* ─── Footer ─── */
+.app-footer {
+  text-align: center;
+  padding: 18px;
+  font-size: 0.75rem;
+  color: #2e2e48;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
